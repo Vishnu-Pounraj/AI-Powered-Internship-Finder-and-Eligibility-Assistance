@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Powered Internship Finder & Eligibility Assistance
 
 Backend API built with **FastAPI**, **local MongoDB** (`AsyncMongoClient`), **SentenceTransformers** (`all-MiniLM-L6-v2`), **NumPy cosine similarity**, and a **deterministic eligibility rule engine**.
@@ -120,3 +121,6 @@ npm run dev
 ```
 
 Open `http://localhost:5173` while FastAPI runs on `http://127.0.0.1:8000` (CORS is pre-configured in `main.py`).
+=======
+# AI-Powered-Internship-Finder-and-Eligibility-Assistance
+>>>>>>> 9d26be30d675f901195deddec001bcd4cf368fed
